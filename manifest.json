@@ -1,0 +1,9 @@
+{
+  "name": "บัญชีส่วนตัว",
+  "short_name": "บัญชีส่วนตัว",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e1535",
+  "theme_color": "#1e1535",
+  "orientation": "portrait"
+}
